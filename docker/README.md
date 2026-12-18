@@ -3,6 +3,11 @@
 Изолированные контейнерные стеки для каждого разработчика на общем сервере.
 Все контейнеры подключены к сети `sim-shared` и видят друг друга по DNS-именам.
 
+Это интерактивные окружения для работы с симуляторами. Сайт, единый Django-бэкенд,
+его dev-режим и HTTP-воркеры поддерживаются в
+[traffic-simulators/checker](https://github.com/B216-lab/traffic-simulators/tree/main/checker).
+Для запуска сайта использовать тот репозиторий; отдельный `django-app/` здесь удалён.
+
 > Полный runbook с инструкциями по добавлению новых контейнеров:
 > [`wiki/projects/traffic-sim/docker-setup.md`](../wiki/projects/traffic-sim/docker-setup.md)
 
